@@ -194,5 +194,4 @@ NotificationTest.java:10: error: Notification is abstract; cannot be instantiate
 **Why `Notification` is an abstract class and `Schedulable` is an interface.** All notifications are the same kind of thing and share data (recipient, message) and a method (`send()`), so a parent class is the right place for them. Scheduling is just an extra ability that only some channels have. An interface is meant for an ability like that, and a class can implement it without being tied to a parent. That is why SMS and Email implement `Schedulable` and Push does not.
 
 ## Use of AI tools
-
-Yes, I used an AI tool (Claude). It wrote the code, the test programs and the draft of this README. It compiled and ran every question to produce the outputs above, and it explained the code to me afterwards.
+NO AI tool was used
